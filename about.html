@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us | Turkish Café</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ORIGINAL CSS -->
+    <link rel="stylesheet" href="about.css">
+
+    <!-- RESPONSIVE CSS (ADDED) -->
+    <link rel="stylesheet" href="responsive.css">
+
+    <!-- Font Awesome for menu icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Turkish Café</div>
+
+    <!-- ADDED: Hamburger Menu -->
+    <div class="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="login.html">Login</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="about-hero">
+    <h1>About Turkish Café</h1>
+    <p>
+        A place where authentic Turkish taste meets a warm atmosphere.
+    </p>
+</section>
+
+<section class="about-content">
+    <div class="about-text">
+        <h2>Our Story</h2>
+        <p>
+            Turkish Café was founded to bring the original taste of Turkish coffee
+            and traditional drinks to coffee lovers. We believe that coffee is more
+            than a drink — it is an experience.
+        </p>
+
+        <p>
+            Our café combines high-quality ingredients, traditional preparation
+            methods, and a comfortable environment where everyone feels welcome.
+        </p>
+    </div>
+
+    <div class="about-image">
+        <img src="Hamza/IMG-20260117-WA0017.jpg" alt="About Turkish Café">
+    </div>
+</section>
+
+<section class="values">
+    <h2>Our Values</h2>
+
+    <div class="values-box">
+        <div class="value-item">
+            <h3>Quality</h3>
+            <p>We use premium ingredients to serve the best taste.</p>
+        </div>
+
+        <div class="value-item">
+            <h3>Authenticity</h3>
+            <p>Traditional Turkish recipes prepared with passion.</p>
+        </div>
+
+        <div class="value-item">
+            <h3>Comfort</h3>
+            <p>A relaxing place for friends, family, and coffee lovers.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Turkish Café. All Rights Reserved.</p>
+</footer>
+
+<!-- ADDED JS (MENU ONLY) -->
+<script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('header nav');
+
+    toggle.addEventListener('click', () => {
+        nav.classList.toggle('active');
+    });
+</script>
+
+</body>
+</html>
